@@ -1,6 +1,6 @@
 #STM(Sejong Traditional Market) develop Project
 
-###Welcome to STM project.
+Welcome to STM project.
 
 ###Research Advisor - 유용석
 
