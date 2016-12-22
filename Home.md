@@ -2,4 +2,12 @@
 
 Welcome to STM project.
 
-### dfa
+Research Advisor - 유용석
+
+Teaching Assistant - 최유진
+
+Project Member - 진현두, 안연상, 이현석, 이상민, 조완기, 서주연
+
+purpose - 세종 조치원 마켓을 활성화하기 위한 앱을 작성하며 UX/UI 디자인에 대한 이론을 적용시켜 본다.
+
+
