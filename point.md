@@ -17,3 +17,5 @@
 
 회전 모습<br />
 ![rotation](barcode_rotation.jpg)
+
+last edit: Sangmin Lee
