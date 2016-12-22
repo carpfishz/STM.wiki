@@ -11,4 +11,5 @@ Welcome to STM project.
 ###Purpose 
 - 세종 전통 시장을 활성화하기 위한 앱을 작성하며 UX/UI디자인 요소를 적용시킨다.
 
+last edit : JOWANKI
 
