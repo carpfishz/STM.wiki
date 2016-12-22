@@ -4,3 +4,5 @@ affinity diagram
 ![image3](aff3.jpg)
 ![image4](aff4.jpg)
 ![image5](aff5.jpg)
+
+last edit: Sangmin Lee
